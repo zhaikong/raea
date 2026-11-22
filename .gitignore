@@ -96,8 +96,6 @@ docs/craft/phase9/
 .projects/vault
 .projects/state.test.json
 .projects/state.local.test.json
-.env
-.env.*
 !.env.example
 # a session's throwaway scripts beside the SDK (sdk/raea/.scratch-N/), never committed
 sdk/raea/.scratch-*/
@@ -109,3 +107,4 @@ sdk/raea/.scratch-*/
 /examples/materials/wear/assets/
 # tools/bevy-parity links each example folder's assets/ to Bevy's checkout at run time (an absolute, per-machine path)
 /sdk/raea/bench/bevy-parity/**/assets
+config.bat

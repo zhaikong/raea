@@ -4,7 +4,7 @@
   "description": "QuickJS's Intl (raea-runtime-jsengine): FormatJS's polyfills and their CLDR data, packed by build.ts into ../intl.pack",
   "license": "MIT",
   "scripts": {
-    "build": "bun build.ts"
+    "build": "node init && bun build.ts"
   },
   "dependencies": {
     "@formatjs/intl-getcanonicallocales": "3.3.0",

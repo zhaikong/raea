@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "bun build src/entry.tsx --outfile dist/bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax && bun build src/dom-entry.tsx --outfile dist/dom-bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax && bun build src/scene-entry.tsx --outfile dist/scene-bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax"
+    "build": "node init && bun build src/entry.tsx --outfile dist/bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax && bun build src/dom-entry.tsx --outfile dist/dom-bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax && bun build src/scene-entry.tsx --outfile dist/scene-bundle.js --format iife --target browser --define process.env.NODE_ENV='\"production\"' --minify-syntax"
   },
   "dependencies": {
     "acorn": "8.14.0",
